@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proceso | Yao Cabrera</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/nes.css@2.3.0/css/nes.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+
+<script src="sonido.js"></script>
+<script src="musica.js"></script>
+
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a class="nes-btn " href="index.html">Inicio</a></li>
+        <li><a class="nes-btn is-primary" href="proceso.html">Proceso</a></li>
+        <li><a class="nes-btn " href="equipo.html">Equipo</a></li>
+        <li><a class="nes-btn " href="jugar.html">Jugar</a></li>
+      </ul>
+    </nav>
+    <h1>Cómo lo hicimos</h1>
+  </header>
+
+  <main>
+
+    <section class="nes-container is-dark with-title">
+      <h2 class="title">La idea</h2>
+      <p>La consigna era contar "un día especial de mi vida". Quien mas perfecto que el mismo Yao Cabrera, un influencer
+        del cual vive de dias randoms y especiales que ve caer sus números mientras busca viralizarse constantemente
+        para revivir en la polemica. El relato tiene 3 caminos: el auto, la historia polémica y el escrache falso.</p>
+    </section>
+
+    <section class="nes-container is-dark with-title">
+      <h2 class="title">El diagrama</h2>
+      <p>Antes de programar armamos todo el recorrido en Figma: 32 nodos y 15 finales.</p>
+      <img src="img/diagrama.png" alt="Diagrama de Figma con los caminos de la historia" style="width:100%">
+    </section>
+
+    <section class="nes-container is-dark with-title">
+      <h2 class="title">Las imágenes y el sonido</h2>
+      <p>Todas las pantallas tienen una imagen hecha con Gemini. Sumamos música de fondo, sonido de click y la
+        tipografía pricedow para los títulos.</p>
+    </section>
+
+    <section class="nes-container is-dark with-title">
+      <h2 class="title">Etapas</h2>
+      <ul class="nes-list is-disc">
+        <li>Aventura gráfica: Resuelto con una máquina de estados y arreglos donde cada pantalla es un nodo. Aventura de
+          la cual nos inspiramos totalmente en la vida caotica de Yao.</li>
+        <li>Mini juego: Yao esquiva el hate que tira Duki y junta tanta viralidad como puede durante 60 segundos, con
+          una sola vida. Está hecho con las clases Juego, Personaje, Enemigo, Hate y Like, ademas de haber trabajado con
+          la orientacion a objetos.</li>
+        <li>Los dos están hechos con p5.js.</li>
+      </ul>
+    </section>
+
+    <section class="nes-container is-dark with-title">
+      <h2 class="title">Este sitio</h2>
+      <p>Está hecho con HTML, CSS y el framework NES.css, el cual decidimos mas acorde a nuestra tematica por su
+        sensacion tanto arcade como su estilo retro, ademas sentiamos que mantenia un diseño apto y divertido
+        como para nuestros juegos. El diseño propio (colores, fuentes y distribución) está en nuestro styles.css.</p>
+    </section>
+  </main>
+
+  <img class="imagenfinal" src="img/yaopelado.png" alt="Yao pelado">
+</body>

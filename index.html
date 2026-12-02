@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | Yao Cabrera</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/nes.css@2.3.0/css/nes.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+
+<script src="sonido.js"></script>
+<script src="musica.js"></script>
+
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a class="nes-btn is-primary" href="index.html">Inicio</a></li>
+        <li><a class="nes-btn " href="proceso.html">Proceso</a></li>
+        <li><a class="nes-btn " href="equipo.html">Equipo</a></li>
+        <li><a class="nes-btn " href="jugar.html">Jugar</a></li>
+      </ul>
+    </nav>
+    <h1>El día especial de Yao</h1>
+  </header>
+
+  <main>
+
+    <div class="fila">
+      <img src="img/portada.jpg" alt="Portada de la aventura gráfica de Yao">
+      <section class="nes-balloon from-left is-dark">
+        <p>Tirando rostro para disimular que se me cayó el alcance. no me tira una mano?</p>
+      </section>
+    </div>
+
+    <section class="nes-container is-dark with-title">
+      <h2 class="title">Seguidores de Yao</h2>
+      <p class="contador" id="seguidores">12.480</p>
+      <p style="text-align:center">
+        <button type="button" class="nes-btn is-warning" id="viralizar">¡Viralizar!</button>
+      </p>
+    </section>
+
+    <section class="nes-container is-dark with-title">
+      <h2 class="title">De qué trata</h2>
+      <p>Yao es un influencer que nota que su alcance recontra cae como de costumbre, asique decide hacer lo que sea
+        para volver a viralizarse y entrar en la cuspide de la tendencia (por mas polemica que sea). Vos elegís como yao
+        va a usar sus habilidades cognitivas superiores para elegir su mejor final posible (o el peor).</p>
+      <p style="text-align:center"><a class="nes-btn is-success" href="jugar.html">Jugar ahora</a></p>
+    </section>
+
+    <script>
+      let seguidores = 12480;
+      const pantalla = document.getElementById('seguidores');
+
+      function mostrar() {
+        pantalla.textContent = seguidores.toLocaleString('es-AR');
+      }
+      setInterval(function () { seguidores = seguidores - 1; mostrar(); }, 600);
+
+      document.getElementById('viralizar').addEventListener('click', function () {
+        seguidores = seguidores + 250;
+        mostrar();
+      });
+    </script>
+  </main>
+
+</body>

@@ -1,0 +1,104 @@
+:root {
+  --noche: #1a0b3b;   
+  --fucsia: #ff2e93;
+  --amarillo: #ffd23f;
+  --celeste: #3ad1ff;
+}
+
+body {
+  font-family: 'VT323', monospace;  
+  font-size: 24px;
+  color: #fff;
+  background: linear-gradient(160deg, var(--noche) 0%, #5b1a8f 55%, var(--fucsia) 130%) fixed;
+  margin: 0;
+}
+
+h1, h2, h3, .nes-btn, .contador { font-family: 'Press Start 2P', monospace; }
+header, main, footer { max-width: 900px; margin: 0 auto; padding: 1rem; }
+h1 { font-size: 1.6rem; line-height: 1.5; color: var(--amarillo); text-shadow: 4px 4px 0 var(--fucsia); }
+h1 { text-align: center; }
+h2 { font-size: 1rem; line-height: 1.6; }
+.nes-container { margin-bottom: 2rem; }
+.nes-container p, .nes-container li { line-height: 1.3; }
+
+nav ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; list-style: none; padding: 0; }
+
+
+.fila { display: flex; gap: 1.5rem; align-items: center; margin-bottom: 2rem; }
+.fila-inversa { flex-direction: row-reverse; }   
+.fila img { width: 45%; image-rendering: pixelated; border: 4px solid #ffffff; }
+.fila > .nes-balloon { flex: 1; margin: 0; }
+
+.contador { color: var(--amarillo); font-size: 1.1rem; text-align: center; }
+
+.equipo { display: flex; gap: 1.5rem; }
+.equipo .nes-container { flex: 1; }
+
+footer { text-align: center; }
+
+.foto-equipo { width: 100%; display: block; }
+
+.equipo { margin-bottom: 2rem; }
+
+body { cursor: url("img/cursor.png") 0 0, auto; }
+
+
+
+main.main-juego { max-width: 1200px; } 
+
+main.main-juego .nes-container {
+  display: flex;            
+  flex-direction: column;    
+  align-items: center;       
+}
+
+.marco-juego { --escala: 1.25; margin: 0 auto 1rem; }
+.marco-aventura { width: calc(816px * var(--escala)); height: calc(470px * var(--escala)); }
+.marco-mini     { width: calc(816px * var(--escala)); height: calc(420px * var(--escala)); }
+
+.marco-juego iframe {
+  width: 816px;                    
+  border: 0;
+  display: block;
+  background: #212529;
+  transform: scale(var(--escala));
+  transform-origin: top left;
+}
+.marco-aventura iframe { height: 470px; }   
+.marco-mini iframe { height: 420px; }  
+
+@media (max-width: 1150px) {
+  .marco-juego { --escala: 1; }
+}
+
+@media (max-width: 860px) {
+  .marco-aventura, .marco-mini { width: 100%; height: auto; }
+  .marco-juego iframe { width: 100%; }
+}
+
+.portada-juego {
+  display: block;      
+  width: 100%;         
+  max-width: 400px;   
+  margin-bottom: 1rem; 
+}
+
+.cancion { text-align: center; margin: 0 0 1rem; } 
+.cancion a { color: var(--amarillo); }
+
+.imagenfinal {
+  display: block;      
+  width: 100%;         
+  max-width: 600px;    
+  margin: 0 auto 2rem;  
+  border: 4px solid #fff; 
+}
+
+/*para celulares*/
+@media (max-width: 600px) {
+  body { font-size: 20px; }
+  h1 { font-size: 1.1rem; }
+  nav ul { flex-direction: column; align-items: stretch; text-align: center; }
+  .fila, .fila-inversa, .equipo { flex-direction: column; }
+  .fila img { width: 100%; }
+}
